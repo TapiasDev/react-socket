@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { socket } from './lib/socket';
 import { createItem, deleteItem, fetchItems, updateItem } from './lib/api';
 import type { Item } from './lib/api';
-import './app.css';
+import './App.css';
 
 export default function App() {
   const [items, setItems] = useState<Item[]>([]);
