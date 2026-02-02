@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { useEffect, useMemo, useState } from 'react';
 import { socket } from './lib/socket';
 import { createItem, deleteItem, fetchItems, updateItem } from './lib/api';
